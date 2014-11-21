@@ -12,3 +12,4 @@ This instructions could work on Ubuntu 12.04:
 After you have installed all the dependencies first start the controller with the vlan_switching module.
 
 Second, start the topology.
+$sudo python start.py

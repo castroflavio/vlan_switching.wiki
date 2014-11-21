@@ -1,1 +1,7 @@
-Welcome to the vlan_switching wiki!
+Data traffic patterns have been changing drastically in the last years. The increasing amount of video and mobile traffic, as well as the growth in popularity of cloud-based solutions are requiring the networks to support a very challenging environment.
+
+One solution that has been reasonably effective in addressing those challenges is Network Virtualization. The provisioning of isolated tenants above the same underlying infrastructure can allow the deployment of very interesting services. 
+
+The first question that comes with every new network technology is, how do you guarantee Quality of Service. It's not clear for us, how current Network Virtualization technologies address this challenge.
+
+Our work aims to leverage existing Layer 2 QoS technologies in order to provide some predictable performance guarantees on different Vlans. We basically split the network in one high priority slice and one best-effort slice using IEEE 802.1p. We designed and developed an OpenFlow 1.3 based solution to provision different network slices based on the Vlan definition, additionally we use OpenFlow 1.3 QoS capabities to reassign network trafic to a best-effort layer of the network according to the resource allocation policies defined in the controller.

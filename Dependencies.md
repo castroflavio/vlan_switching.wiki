@@ -8,7 +8,7 @@ Verify Ryu is installed:
 Verify OVS is installed:  
 `$ sudo ovs-vsctl show`  
 `f17d4c0d-05cf-4d72-8bdf-a89d8894b622`  
-Now let's see if it's working! We are gonna run MacLearning on RYU. Then run a basic mininet topology with OVS to connect to it.  
+Now let's see if it's working! We are gonna run MacLearning on RYU. Then run a basic mininet topology with OVS to connect to it.   
 `$ ryu-manager ~/ryu/ryu/app/simple_switch.py &`  
 `$ sudo mn --controller remote`  
 `mininet> pingall`  
@@ -28,7 +28,7 @@ Now, close mininet and let's test the OVS standalone mode:
 Verify the CPqD's switch is installed:  
 `$ dpctl --version`  
 `dpctl 1.3.0 compiled Nov 19 2014 17:55:31`  
- Now let's test it with the RYU controller
+ Now let's test it with the RYU controller:   
 `$ ryu-manager ~/ryu/ryu/app/simple_switch_13.py &`  
 `$ sudo mn --controller remote --switch user`  
 `mininet> pingall`  

@@ -1,3 +1,6 @@
+To install ryu, do 
+
+To inst
 Verify Mininet is installed:  
 `$ mn --version`  
 `2.2.0b1`  
